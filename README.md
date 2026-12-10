@@ -1,5 +1,7 @@
 # ubm-scalp-viz
 
+Live demo: https://jagritvats.github.io/ubm-scalp-viz/
+
 In-browser 3D EEG scalp-attention visualizer and montage dropout simulator running Meta FAIR's `facebook/universal-brain-xtiny` encoder directly in WebGPU / WASM via `onnxruntime-web`.
 
 No server, no fake animations, and no precomputed attention maps. Clicking a montage preset or switching EEG recordings runs a real forward pass of the sliced Universal Brain EEG encoder inside the browser and renders the last-layer self-attention weights and global embedding drift live.
