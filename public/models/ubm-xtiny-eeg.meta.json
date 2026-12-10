@@ -1,0 +1,46 @@
+{
+  "source_checkpoint": "facebook/universal-brain-xtiny",
+  "license_weights": "CC-BY-NC-4.0",
+  "license_code": "MIT",
+  "encoder_layers": 6,
+  "encoder_dim": 128,
+  "encoder_heads": 2,
+  "n_register_tokens": 4,
+  "sample_rate_hz": 200,
+  "window_seconds": 8.0,
+  "patch_seconds": 0.5,
+  "n_time_patches": 16,
+  "sliced_parameters": 1823872,
+  "onnx_bytes": 7417214,
+  "onnx_mb": 7.42,
+  "parity": {
+    "64ch": {
+      "max_abs_diff_embedding": 1.6689300537109375e-06,
+      "max_abs_diff_patch_attn": 1.979060471057892e-09,
+      "max_abs_diff_register_attn": 2.444721758365631e-09,
+      "max_abs_diff_channel_attn": 2.0116567611694336e-07,
+      "cosine_similarity_vs_pytorch": 1.0
+    },
+    "19ch": {
+      "max_abs_diff_embedding": 1.0728836059570312e-06,
+      "max_abs_diff_patch_attn": 6.51925802230835e-09,
+      "max_abs_diff_register_attn": 9.778887033462524e-09,
+      "max_abs_diff_channel_attn": 4.76837158203125e-07,
+      "cosine_similarity_vs_pytorch": 1.0000001192092896
+    },
+    "16ch": {
+      "max_abs_diff_embedding": 9.5367431640625e-07,
+      "max_abs_diff_patch_attn": 6.984919309616089e-09,
+      "max_abs_diff_register_attn": 6.51925802230835e-09,
+      "max_abs_diff_channel_attn": 5.960464477539062e-07,
+      "cosine_similarity_vs_pytorch": 1.0
+    },
+    "4ch": {
+      "max_abs_diff_embedding": 7.152557373046875e-07,
+      "max_abs_diff_patch_attn": 1.7695128917694092e-08,
+      "max_abs_diff_register_attn": 2.0489096641540527e-08,
+      "max_abs_diff_channel_attn": 6.556510925292969e-07,
+      "cosine_similarity_vs_pytorch": 0.9999998807907104
+    }
+  }
+}
